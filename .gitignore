@@ -1,0 +1,61 @@
+# ==============================
+# Maven
+# ==============================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.jar
+*.war
+*.ear
+
+# ==============================
+# IDE — IntelliJ IDEA
+# ==============================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ==============================
+# IDE — Eclipse / STS
+# ==============================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ==============================
+# IDE — VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Environment / Secrets
+# ==============================
+.env
+.env.*
+application-local.properties
+application-secret.properties
+secrets/
+
+# ==============================
+# JaCoCo Coverage Reports
+# ==============================
+target/site/jacoco/
